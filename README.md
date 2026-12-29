@@ -10,9 +10,9 @@ Your first crossing might be a one-block-wide dirt bridge. Your next one could b
 
 ## Play Skybound
 
-[Development builds](https://github.com/Pix3lM0on/skybound/actions/workflows/build.yml) · [Releases](https://github.com/Pix3lM0on/skybound/releases)
+[Download Beta 1](https://github.com/Pix3lM0on/skybound/releases/tag/v1.0.0-beta.1) · [All releases](https://github.com/Pix3lM0on/skybound/releases) · [Development builds](https://github.com/Pix3lM0on/skybound/actions/workflows/build.yml)
 
-Skybound 1.0 is in development. Download the **Skybound** artifact from a successful build and unzip it once. Pick the `.mrpack` for your setup.
+Choose a `.mrpack` from the release assets. Back up existing worlds before trying a beta.
 
 | Edition | How to use it |
 | --- | --- |
