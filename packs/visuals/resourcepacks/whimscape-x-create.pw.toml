@@ -1,0 +1,16 @@
+name = "whimscape-x-create"
+filename = "Whimscape-x-Create-1.21.1_r12.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/sR2V0LIy/versions/lAs8r06a/Whimscape-x-Create-1.21.1_r12.zip"
+hash-format = "sha512"
+hash = "9b7dd27b21b679ca0f9517709720465fd44ad8b31edfa1afb7bcf044d1f16c715c1354e9c00afc074bc1a5b54f22f7f3fe524ea52bb0dd76bfe7c0ea0fbbb247"
+
+[update.modrinth]
+mod-id = "sR2V0LIy"
+version = "lAs8r06a"
+
+[skybound]
+size = 1189184
+sha1 = "22034e30be0ad6c16e1c5dfd744d13fc84196434"

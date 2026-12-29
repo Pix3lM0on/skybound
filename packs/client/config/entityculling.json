@@ -1,0 +1,8 @@
+{
+  "configVersion": 9,
+  "skipBlockEntityCulling": true,
+  "blockEntityFrustumCulling": false,
+  "tickCulling": false,
+  "tracingDistance": 64,
+  "sleepDelay": 25
+}

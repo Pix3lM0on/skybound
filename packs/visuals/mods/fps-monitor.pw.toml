@@ -1,0 +1,16 @@
+name = "fps-monitor"
+filename = "FPS-Monitor-1.21.1-1.4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/3AHrP4M0/versions/lO8uYoKb/FPS-Monitor-1.21.1-1.4.0.jar"
+hash-format = "sha512"
+hash = "581940bec0d0f42a1fb7ef45dcce92ef5eff52c42bcc57724f123f31fa25f6a65bdf897511c0d6bcda5c5b8bef0087066118f8a0a75fd744b7b9cf56fc7280de"
+
+[update.modrinth]
+mod-id = "3AHrP4M0"
+version = "lO8uYoKb"
+
+[skybound]
+size = 123970
+sha1 = "34b55854486c8165b7cb01bbf36d2592e3ff97f3"

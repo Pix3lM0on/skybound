@@ -1,0 +1,14 @@
+version:3955
+renderDistance:4
+simulationDistance:5
+maxFps:60
+graphicsMode:0
+renderClouds:"true"
+particles:2
+biomeBlendRadius:0
+entityDistanceScaling:0.5
+enableVsync:false
+resourcePacks:["vanilla","mod_resources","file/Skybound.zip"]
+incompatibleResourcePacks:[]
+mipmapLevels:2
+entityShadows:false

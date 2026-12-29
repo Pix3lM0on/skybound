@@ -1,0 +1,15 @@
+version:3955
+renderDistance:6
+simulationDistance:5
+maxFps:60
+graphicsMode:0
+renderClouds:"true"
+particles:1
+biomeBlendRadius:0
+entityDistanceScaling:0.5
+enableVsync:false
+resourcePacks:["vanilla","mod_resources","file/FreshAnimations_v1.11.3_1.20+.zip","file/FA+All_Extensions-v1.10.3.zip","file/Skybound.zip"]
+incompatibleResourcePacks:[]
+entityShadows:false
+mipmapLevels:2
+key_gui.xaero_toggle_map:key.keyboard.f8

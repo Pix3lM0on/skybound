@@ -1,0 +1,16 @@
+name = "collective"
+filename = "collective-1.21.1-9.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/wGL9qjma/collective-1.21.1-9.10.jar"
+hash-format = "sha512"
+hash = "cb82890677a4c43e744df9f9141920a00ee42554da4a7c9278906ae638120802f41d844f0801726d7eb262c84edb32bf3f4e1bf44b89e35bbf8ab04396285e48"
+
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "wGL9qjma"
+
+[skybound]
+size = 1836031
+sha1 = "a5e93a4d5a85503034b2c08a5ebd27c7202428bd"

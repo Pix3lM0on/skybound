@@ -1,0 +1,30 @@
+# Skybound desktop | Create: Sky 0.1.2 | Intel UHD test preset
+
+[clouds]
+enabled = true
+cloudHeight = 192
+cloudThickness = 128
+blockSize = 4
+coverage = 0.5
+rainCoverage = 0.88
+windSpeed = 1.5
+windDirection = 270.0
+evolution = 1.0
+seed = 0
+lightAbsorption = 1.0
+brightness = 1.0
+nightBrightness = 0.6
+
+[shadows]
+cloudShadows = false
+shadowStrength = 0.25
+
+[lightShafts]
+lightShafts = false
+shaftStrength = 1.0
+haze = 1.0
+
+[quality]
+farClouds = false
+cloudSteps = 128
+shaftSteps = 32

@@ -1,0 +1,16 @@
+name = "proceduralbites"
+filename = "proceduralbites-0.1.0+neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WkY5Pi7j/versions/QF2P2mhy/proceduralbites-0.1.0%2Bneoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "1416478b868870401eaa8294872ef12f815c1d73847d2398cb19ecd39810383adf47a40e6c53b77223bf6c64cb44b91a1d11da2e7deccb5f91441363b7c194be"
+
+[update.modrinth]
+mod-id = "WkY5Pi7j"
+version = "QF2P2mhy"
+
+[skybound]
+size = 189742
+sha1 = "bdc757ee5472aad9dcdded16915d8ec5e653957c"

@@ -1,0 +1,16 @@
+name = "whimscape-x-sophisticated"
+filename = "Whimscape x Sophisticated_2.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bOPZgs2U/versions/XVtpXXUw/Whimscape%20x%20Sophisticated_2.0.zip"
+hash-format = "sha512"
+hash = "64393c77274443076f5e0b4177634d4d13275efb702509c5b34a3599252f2bed8482427a7c7ebb798e22f7a3eb9140647386286896c9f96f3bf30ead75841581"
+
+[update.modrinth]
+mod-id = "bOPZgs2U"
+version = "XVtpXXUw"
+
+[skybound]
+size = 241199
+sha1 = "69395cd7e4f72e405748748ac17efd9e6deba049"
