@@ -51,32 +51,3 @@ jobs:
           flags=()
           if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
           gh release create "$GITHUB_REF_NAME" dist/*.mrpack --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes "${flags[@]}"
-
-  beta-one:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.head_commit.message == 'Publish Skybound 1.0.0 Beta 1'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/download-artifact@v4
-        with:
-          name: Skybound
-          path: dist
-      - name: Publish the tested Beta 1 artifacts
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          cd dist
-          for edition in Client Android Server; do
-            test -s "Skybound-$edition-1.0.0-beta.1.mrpack"
-          done
-          sha256sum Skybound-*-1.0.0-beta.1.mrpack > SHA256SUMS
-          gh release create v1.0.0-beta.1 Skybound-*-1.0.0-beta.1.mrpack SHA256SUMS \
-            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
-            --title "Skybound 1.0.0 Beta 1 — The Archipelago" \
-            --notes-file ../releases/v1.0.0-beta.1.md
