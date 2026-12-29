@@ -1,0 +1,17 @@
+/build/
+/dist/
+*.jar
+*.mrpack
+__pycache__/
+.venv/
+.env
+*.log
+*.mv.db
+*.key
+*.pem
+usercache.json
+ops.json
+whitelist.json
+servers.dat
+saves/
+world/
