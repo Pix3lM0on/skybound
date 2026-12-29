@@ -1,53 +1,90 @@
-<p align="center"><img src="assets/icon.png" width="104" alt="SB"></p>
-<h1 align="center">Skybound</h1>
-<p align="center"><strong>Bound to the skies!</strong><br>Minecraft Java 1.21.1 · NeoForge 21.1.269 · Java 21</p>
+<p align="center">
+  <img src="assets/skybound.png" width="680" alt="Skybound">
+</p>
+<p align="center">
+  <strong>Bound to the skies!</strong><br>
+  Minecraft Java 1.21.1 · NeoForge 21.1.269 · Java 21
+</p>
 
-Build an airship, chart the floating islands and give your friends a lift. Skybound pairs Sky Archipelago terrain with Create Aeronautics, Sable physics, ComputerCraft and radio communication.
+Your first crossing might be a one-block-wide dirt bridge. Your next one could be a radio-equipped airship you built yourself. Explore floating islands, build a factory with Create and use CC: Tweaked to run a transport network between ports.
 
-## Play
+## Play Skybound
 
-This is the 1.0 development branch. Download the **Skybound** artifact from a successful [Actions run](../../actions/workflows/build.yml) or pick an individual pack from [Releases](../../releases) once tagged. Unzip the Actions download once to get the three `.mrpack` files.
+[Development builds](https://github.com/Pix3lM0on/skybound/actions/workflows/build.yml) · [Releases](https://github.com/Pix3lM0on/skybound/releases)
 
-| Pack | Use | Defaults |
+Skybound 1.0 is in development. Download the **Skybound** artifact from a successful build and unzip it once. Pick the `.mrpack` for your setup.
+
+| Edition | How to use it |
+| --- | --- |
+| **Client** | Import into a new desktop launcher instance. |
+| **Android** | Import into Amethyst Launcher to play on your phone. |
+| **Server** | Use a server-side Modrinth pack installer to host your own world. |
+
+For singleplayer, choose **Sky Islands** and the **Skybound** preset. The server pack has the **whitelist enabled by default** and includes **Creeper Warning**, a datapack that makes nearby creepers glow green.
+
+A public server is planned for later.
+
+<details>
+<summary><strong>Included mods (74)</strong> · Click to expand</summary>
+
+### All three editions (39)
+
+| A–C | E–M | N–Y |
 | --- | --- | --- |
-| Client | Import into a new desktop instance | Create: Sky clouds, Fresh Animations, LambDynamicLights, 6 chunks, 50% minimum scale |
-| Android | Import into a separate Amethyst instance | Sable Android patch, vanilla clouds, Flywheel backend off, 4 chunks, 40% minimum scale |
-| Server | Install with a NeoForge-compatible server-side mrpack installer | Sky Islands, Creeper Warning, SB icon, whitelist, flight permitted |
+| [AppleSkin](https://modrinth.com/mod/EsAfCjCV) | [Effortless Building](https://modrinth.com/mod/DYtfQEYj) | [Nature's Compass](https://modrinth.com/mod/fPetb5Kh) |
+| [Balm](https://modrinth.com/mod/MBAkmtvl) | [Explorer's Compass](https://modrinth.com/mod/RV1qfVQ8) | [Placebo](https://modrinth.com/mod/tCkE8p2N) |
+| [CC: Tweaked](https://modrinth.com/mod/gu7yAYhd) | [Fast Suite](https://modrinth.com/mod/roccmqou) | [Polymorph](https://modrinth.com/mod/tagwiZkJ) |
+| [Cloth Config v15 API](https://modrinth.com/mod/9s6osm5g) | [Ferrite Core](https://modrinth.com/mod/uXXizFIs) | [Puzzles Lib](https://modrinth.com/mod/QAGBst4M) |
+| [Clumps](https://modrinth.com/mod/Wnxd13zP) | [Hang Glider](https://modrinth.com/mod/uHWrqYcS) | [Sable](https://modrinth.com/mod/T9PomCSv) |
+| [Collective](https://modrinth.com/mod/e0M1UDsY) | [Inventorio](https://modrinth.com/mod/LcafSQPm) | [Simple Radio](https://modrinth.com/mod/S7b8mMXS) |
+| [Corpse](https://modrinth.com/mod/WrpuIfhw) | [Jade](https://modrinth.com/mod/nvQzSEkH) | [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) |
+| [Crafting Tweaks](https://modrinth.com/mod/DMu0oBKf) | [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) | [Sky Archipelago](https://modrinth.com/mod/sHFNUlBU) |
+| [Create](https://modrinth.com/mod/LNytGWDc) | [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) | [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) |
+| [Create Aeronautics](https://modrinth.com/mod/oWaK0Q19) | [Lexiconfig](https://modrinth.com/mod/D157Rgyf) | [Sophisticated Core](https://modrinth.com/mod/nmoqTijg) |
+| [Create: Avionics](https://modrinth.com/mod/h4nsLvjf) | [Lithium](https://modrinth.com/mod/gvQqBUqZ) | [spark](https://modrinth.com/mod/l6YH9Als) |
+| [Create: Connected](https://modrinth.com/mod/Vg5TIO6d) | [Mezz Config](https://modrinth.com/mod/7tEfOcA7) | [Tree Harvester](https://modrinth.com/mod/abooMhox) |
+| [Create: Copycats+](https://modrinth.com/mod/UT2M39wf) | [ModernFix](https://modrinth.com/mod/nmDcB62a) | [YARRP](https://modrinth.com/mod/Z2RtCqwR) |
 
-Both player packs use vanilla textures by default. Whimscape and its matching patches are available in Resource Packs. Keep the Skybound title pack enabled. For singleplayer, create a **new world**, choose **Sky Islands** and check the **Skybound** preset. Back up existing saves first.
+### Client and Android (20)
 
-For a slower desktop, try disabling clouds in `config/createsky-client.toml` under `[clouds]`. Keep the Sodium pin with the current Sable and Veil versions. The Android profile omits the desktop rendering stack. Test Android voice and microphone support on your device.
+| A–D | E–P | P–Z |
+| --- | --- | --- |
+| [Aeronautics Flight HUD](https://modrinth.com/mod/w9pGinyI) | [Enchantment Descriptions](https://modrinth.com/mod/UVtY3ZAC) | [Procedural Bites](https://modrinth.com/mod/WkY5Pi7j) |
+| [Better Advancements](https://modrinth.com/mod/Q2OqKxDG) | [FPS Monitor](https://modrinth.com/mod/3AHrP4M0) | [RenderScale](https://modrinth.com/mod/Va8PJBFX) |
+| [Better Mount HUD](https://modrinth.com/mod/eJavP8Jd) | [ImmediatelyFast](https://modrinth.com/mod/5ZwdcRci) | [Searchables](https://modrinth.com/mod/fuuu3xnx) |
+| [BetterF3](https://modrinth.com/mod/8shC1gFX) | [Inventory Profiles Next](https://modrinth.com/mod/O7RBXm3n) | [ShulkerBoxTooltip](https://modrinth.com/mod/2M01OLQq) |
+| [Bookshelf](https://modrinth.com/mod/uy4Cnpcm) | [libIPN](https://modrinth.com/mod/onSQdWhM) | [Xaero's Minimap](https://modrinth.com/mod/1bokaNcj) |
+| [Controlling](https://modrinth.com/mod/xv94TkTM) | [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) | [Zume](https://modrinth.com/mod/o6qsdrrQ) |
+| [Dynamic FPS](https://modrinth.com/mod/LQ3K71Q1) | [PrickleMC](https://modrinth.com/mod/aaRl8GiW) |  |
 
-## Host
+### Client only (13)
 
-1. Install the Server pack in an empty directory. Review the Minecraft EULA yourself. Use the NeoForge startup script with Java 21.
-2. Before generating terrain, check that `server.properties`, `config/sky_archipelago-common.toml` and `skybound/datapacks/` are in place. If you change the world folder, move the datapack with it.
-3. Add each player using `whitelist add <name>` in the server console. The template keeps online authentication on, so MixAuth stays inactive. Back up player data before any identity changes.
-4. Minecraft uses TCP 25565 and Simple Voice Chat defaults to UDP 24454. Restrict connectivity to your intended players. The packs contain no host addresses or management credentials.
+| A–C | E–S | S–T |
+| --- | --- | --- |
+| [AmbientSounds](https://modrinth.com/mod/fM515JnW) | [Entity Model Features](https://modrinth.com/mod/4I1XuqiY) | [Sodium Extra](https://modrinth.com/mod/PtjYWJkn) |
+| [BadOptimizations](https://modrinth.com/mod/g96Z4WVZ) | [Entity Texture Features](https://modrinth.com/mod/BVzZfTc1) | [Sound Physics Remastered](https://modrinth.com/mod/qyVF9oeo) |
+| [Better Beds](https://modrinth.com/mod/kKwy3HU9) | [EntityCulling](https://modrinth.com/mod/NNAgCjsB) | [Talking Heads](https://modrinth.com/mod/Os35nfkh) |
+| [Create: Sky](https://www.curseforge.com/minecraft/mc-mods/create-sky) | [LambDynamicLights](https://modrinth.com/mod/yBW8D80W) |  |
+| [CreativeCore](https://modrinth.com/mod/OsZiaDHq) | [Sodium](https://modrinth.com/mod/AANobbMI) |  |
 
-Creepers glow within ten blocks of any player. The warning fades after the last nearby player moves away. Verify with `datapack list enabled`.
+### Android only (1)
 
-## Build locally
+[Sable Android Patch](https://modrinth.com/mod/Fo4aonKl)
 
-Python 3.11+ with the standard library is enough. From the repository root run
+### Server only (1)
 
-```sh
-python3 scripts/build.py
-python3 scripts/test.py
-```
+[MixAuth](https://modrinth.com/mod/GzSiVPHb)
 
-This creates three standalone Packwiz projects in `build/` and three Modrinth archives in `dist/`. The builder reads pinned Packwiz metafiles directly. It does not need network access. To verify the JARs and resource packs too, pass `--cache /path/to/flat-download-folder` to the build command.
+</details>
 
-### Editing the pack
+<details>
+<summary><strong>Resource packs</strong></summary>
 
-- [skybound.toml](skybound.toml) sets the version, loader and layers for each profile.
-- [shared](packs/shared) contains the same gameplay downloads for all three packs.
-- [visuals](packs/visuals) provides both player packs with tools, resource packs and the island preset.
-- [client](packs/client), [android](packs/android) and [server](packs/server) hold platform-specific settings and downloads.
-- [assets](assets) contains the title artwork, splashes and Creeper Warning source.
+- **Client and Android** include the Skybound title art and splashes. Whimscape and its Create and Sophisticated patches are bundled and disabled by default.
+- **Client** also includes Fresh Animations, its All Extensions pack and Whimscape × Fresh Animations.
 
-Keep changes in the source layers. Generated directories are replaced on rebuild. Each `.pw.toml` pins a download URL and SHA-512. Update the extra `[skybound]` SHA-1 and byte size from the same file when changing versions. Keep mod metadata in exactly one layer. The builder checks duplicate projects, sides and shared hashes. Test mod compatibility in game before tagging.
+</details>
 
-Pushes to main and pull requests build and validate the archives. A pushed tag matching the version in skybound.toml, such as `v1.0.0` for `1.0.0`, publishes all three together. Hyphenated versions become prereleases.
+## Build your own
 
-Third-party mods and resource packs belong to their respective authors. Their binaries are downloaded from Modrinth or, for [Create: Sky](https://www.curseforge.com/minecraft/mc-mods/create-sky/files/9772735), CurseForge. Some launchers restrict third-party downloads. If the cloud download is blocked, install the linked 0.1.2 file in the desktop instance.
+See the [build guide](BUILDING.md) to edit the mod lists, build all three editions or check the downloads.
