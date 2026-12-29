@@ -7,6 +7,7 @@ from build import CONFIG, DIST, ROOT, VERSION, digest, require
 
 artifacts = sorted(DIST.glob("Skybound-*.mrpack"))
 require(len(artifacts) == 3, "Expected exactly three packs")
+resource_packs = {}
 for profile in CONFIG["profiles"]:
     base = ROOT / "build" / profile
     pack = tomllib.loads((base / "pack.toml").read_text())
@@ -49,8 +50,16 @@ for profile in CONFIG["profiles"]:
                          "online-mode=true", "enable-rcon=false"):
                 require(prop in props, prop)
             z.read("overrides/skybound/datapacks/Skybound-Creeper-Warning.zip")
+        if profile in ("client", "android"):
+            resource_packs[profile] = {
+                name: entry["hashes"]["sha512"] for name, entry in downloads.items()
+                if name.startswith("resourcepacks/")
+            }
+            resource_packs[profile]["Skybound.zip"] = digest(z.read("overrides/resourcepacks/Skybound.zip"))
         if profile == "android":
             require(any("sable-android-patch" in p for p in downloads), "Android Sable patch")
         if profile == "client":
             require("mods/sodium-neoforge-0.8.12+mc1.21.1.jar" in downloads, "Sodium pin")
         print(profile, "passed")
+
+require(resource_packs["client"] == resource_packs["android"], "Resource packs differ")

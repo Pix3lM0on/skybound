@@ -17,7 +17,7 @@ Skybound 1.0 is in development. Download the **Skybound** artifact from a succes
 | Edition | How to use it |
 | --- | --- |
 | **Client** | Import into a new desktop launcher instance. |
-| **Android** | Import into Amethyst Launcher to play on your phone. |
+| **Android** | Use an Android launcher that supports NeoForge and `.mrpack` imports. We recommend Amethyst. |
 | **Server** | Use a server-side Modrinth pack installer to host your own world. |
 
 For singleplayer, choose **Sky Islands** and the **Skybound** preset. The server pack has the **whitelist enabled by default** and includes **Creeper Warning**, a datapack that makes nearby creepers glow green.
@@ -45,27 +45,27 @@ A public server is planned for later.
 | [Create: Connected](https://modrinth.com/mod/Vg5TIO6d) | [Mezz Config](https://modrinth.com/mod/7tEfOcA7) | [Tree Harvester](https://modrinth.com/mod/abooMhox) |
 | [Create: Copycats+](https://modrinth.com/mod/UT2M39wf) | [ModernFix](https://modrinth.com/mod/nmDcB62a) | [YARRP](https://modrinth.com/mod/Z2RtCqwR) |
 
-### Client and Android (20)
+### Client and Android (22)
 
-| A–D | E–P | P–Z |
+| A–E | E–P | P–Z |
 | --- | --- | --- |
-| [Aeronautics Flight HUD](https://modrinth.com/mod/w9pGinyI) | [Enchantment Descriptions](https://modrinth.com/mod/UVtY3ZAC) | [Procedural Bites](https://modrinth.com/mod/WkY5Pi7j) |
-| [Better Advancements](https://modrinth.com/mod/Q2OqKxDG) | [FPS Monitor](https://modrinth.com/mod/3AHrP4M0) | [RenderScale](https://modrinth.com/mod/Va8PJBFX) |
-| [Better Mount HUD](https://modrinth.com/mod/eJavP8Jd) | [ImmediatelyFast](https://modrinth.com/mod/5ZwdcRci) | [Searchables](https://modrinth.com/mod/fuuu3xnx) |
-| [BetterF3](https://modrinth.com/mod/8shC1gFX) | [Inventory Profiles Next](https://modrinth.com/mod/O7RBXm3n) | [ShulkerBoxTooltip](https://modrinth.com/mod/2M01OLQq) |
-| [Bookshelf](https://modrinth.com/mod/uy4Cnpcm) | [libIPN](https://modrinth.com/mod/onSQdWhM) | [Xaero's Minimap](https://modrinth.com/mod/1bokaNcj) |
-| [Controlling](https://modrinth.com/mod/xv94TkTM) | [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) | [Zume](https://modrinth.com/mod/o6qsdrrQ) |
-| [Dynamic FPS](https://modrinth.com/mod/LQ3K71Q1) | [PrickleMC](https://modrinth.com/mod/aaRl8GiW) |  |
+| [Aeronautics Flight HUD](https://modrinth.com/mod/w9pGinyI) | [Entity Model Features](https://modrinth.com/mod/4I1XuqiY) | [Procedural Bites](https://modrinth.com/mod/WkY5Pi7j) |
+| [Better Advancements](https://modrinth.com/mod/Q2OqKxDG) | [Entity Texture Features](https://modrinth.com/mod/BVzZfTc1) | [RenderScale](https://modrinth.com/mod/Va8PJBFX) |
+| [Better Mount HUD](https://modrinth.com/mod/eJavP8Jd) | [FPS Monitor](https://modrinth.com/mod/3AHrP4M0) | [Searchables](https://modrinth.com/mod/fuuu3xnx) |
+| [BetterF3](https://modrinth.com/mod/8shC1gFX) | [ImmediatelyFast](https://modrinth.com/mod/5ZwdcRci) | [ShulkerBoxTooltip](https://modrinth.com/mod/2M01OLQq) |
+| [Bookshelf](https://modrinth.com/mod/uy4Cnpcm) | [Inventory Profiles Next](https://modrinth.com/mod/O7RBXm3n) | [Xaero's Minimap](https://modrinth.com/mod/1bokaNcj) |
+| [Controlling](https://modrinth.com/mod/xv94TkTM) | [libIPN](https://modrinth.com/mod/onSQdWhM) | [Zume](https://modrinth.com/mod/o6qsdrrQ) |
+| [Dynamic FPS](https://modrinth.com/mod/LQ3K71Q1) | [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) |  |
+| [Enchantment Descriptions](https://modrinth.com/mod/UVtY3ZAC) | [PrickleMC](https://modrinth.com/mod/aaRl8GiW) |  |
 
-### Client only (13)
+### Client only (11)
 
-| A–C | E–S | S–T |
+| A–C | C–S | S–T |
 | --- | --- | --- |
-| [AmbientSounds](https://modrinth.com/mod/fM515JnW) | [Entity Model Features](https://modrinth.com/mod/4I1XuqiY) | [Sodium Extra](https://modrinth.com/mod/PtjYWJkn) |
-| [BadOptimizations](https://modrinth.com/mod/g96Z4WVZ) | [Entity Texture Features](https://modrinth.com/mod/BVzZfTc1) | [Sound Physics Remastered](https://modrinth.com/mod/qyVF9oeo) |
-| [Better Beds](https://modrinth.com/mod/kKwy3HU9) | [EntityCulling](https://modrinth.com/mod/NNAgCjsB) | [Talking Heads](https://modrinth.com/mod/Os35nfkh) |
-| [Create: Sky](https://www.curseforge.com/minecraft/mc-mods/create-sky) | [LambDynamicLights](https://modrinth.com/mod/yBW8D80W) |  |
-| [CreativeCore](https://modrinth.com/mod/OsZiaDHq) | [Sodium](https://modrinth.com/mod/AANobbMI) |  |
+| [AmbientSounds](https://modrinth.com/mod/fM515JnW) | [CreativeCore](https://modrinth.com/mod/OsZiaDHq) | [Sodium](https://modrinth.com/mod/AANobbMI) |
+| [BadOptimizations](https://modrinth.com/mod/g96Z4WVZ) | [EntityCulling](https://modrinth.com/mod/NNAgCjsB) | [Sound Physics Remastered](https://modrinth.com/mod/qyVF9oeo) |
+| [Better Beds](https://modrinth.com/mod/kKwy3HU9) | [LambDynamicLights](https://modrinth.com/mod/yBW8D80W) | [Talking Heads](https://modrinth.com/mod/Os35nfkh) |
+| [Create: Sky](https://www.curseforge.com/minecraft/mc-mods/create-sky) | [Sodium Extra](https://modrinth.com/mod/PtjYWJkn) |  |
 
 ### Android only (1)
 
@@ -80,8 +80,15 @@ A public server is planned for later.
 <details>
 <summary><strong>Resource packs</strong></summary>
 
-- **Client and Android** include the Skybound title art and splashes. Whimscape and its Create and Sophisticated patches are bundled and disabled by default.
-- **Client** also includes Fresh Animations, its All Extensions pack and Whimscape × Fresh Animations.
+Both editions include the same seven resource packs.
+
+- Skybound title art and splashes
+- Fresh Animations
+- Fresh Animations – All Extensions
+- Whimscape
+- Whimscape × Create
+- Whimscape × Sophisticated
+- Whimscape × Fresh Animations
 
 </details>
 
