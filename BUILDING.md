@@ -21,4 +21,7 @@ Keep changes in the source layers. Generated directories are replaced on rebuild
 
 Pushes to main and pull requests build and validate the archives. A pushed tag matching the version in skybound.toml, such as `v1.0.0` for `1.0.0`, publishes all three together. Hyphenated versions become prereleases.
 
-Third-party mods and resource packs belong to their respective authors. Their binaries are downloaded from Modrinth or, for [Create: Sky](https://www.curseforge.com/minecraft/mc-mods/create-sky/files/9772735), CurseForge. Some launchers restrict third-party downloads. If the cloud download is blocked, install the linked 0.1.2 file in the desktop instance.
+Third-party mods and resource packs belong to their respective authors. Most downloads come from Modrinth. If your launcher blocks CurseForge downloads, install the matching files manually in the instance's `mods` folder.
+
+- [Create: Sky 0.1.2](https://www.curseforge.com/minecraft/mc-mods/create-sky/files/9772735) for desktop only
+- [Create: Geothermal 0.1.0](https://www.curseforge.com/minecraft/mc-mods/create-geothermal/files/10609975) for all three editions. The mod appears as Create: Hot Rock in game.

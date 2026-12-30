@@ -25,9 +25,9 @@ For singleplayer, choose **Sky Islands** and the **Skybound** preset. The server
 A public server is planned for later.
 
 <details>
-<summary><strong>Included mods (74)</strong> · Click to expand</summary>
+<summary><strong>Included mods (75)</strong> · Click to expand</summary>
 
-### All three editions (39)
+### All three editions (40)
 
 | A–C | E–M | N–Y |
 | --- | --- | --- |
@@ -44,6 +44,7 @@ A public server is planned for later.
 | [Create: Avionics](https://modrinth.com/mod/h4nsLvjf) | [Lithium](https://modrinth.com/mod/gvQqBUqZ) | [spark](https://modrinth.com/mod/l6YH9Als) |
 | [Create: Connected](https://modrinth.com/mod/Vg5TIO6d) | [Mezz Config](https://modrinth.com/mod/7tEfOcA7) | [Tree Harvester](https://modrinth.com/mod/abooMhox) |
 | [Create: Copycats+](https://modrinth.com/mod/UT2M39wf) | [ModernFix](https://modrinth.com/mod/nmDcB62a) | [YARRP](https://modrinth.com/mod/Z2RtCqwR) |
+| [Create: Geothermal](https://www.curseforge.com/minecraft/mc-mods/create-geothermal) | | |
 
 ### Client and Android (22)
 

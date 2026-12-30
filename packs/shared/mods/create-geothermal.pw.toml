@@ -1,0 +1,12 @@
+name = "Create: Geothermal"
+filename = "create_hotrock-1.21.1-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10609/975/create_hotrock-1.21.1-0.1.0.jar"
+hash-format = "sha512"
+hash = "9c3388e991252cb220916faa2cc524e8905bae3d6e512cfb4e3d3228a2d582f71f5e596832db79a574e7b94a8d6b4b881d5a17c7a207be1b1b8ac2a787c97881"
+
+[skybound]
+size = 589641
+sha1 = "2139296a7299b35d1f754c564509efb356245e68"
