@@ -1,0 +1,9 @@
+[global]
+allowUseMod = true
+allowBreakBlocks = false
+allowPlaceBlocks = true
+allowInteractBlocks = false
+allowCopyPasteStructure = false
+allowUndoRedo = false
+useVanillaReachDistance = true
+maxBlockPlaceVolume = 128

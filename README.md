@@ -10,70 +10,44 @@ Your first crossing might be a one-block-wide dirt bridge. Your next one could b
 
 ## Play Skybound
 
-[Download Beta 1](https://github.com/Pix3lM0on/skybound/releases/tag/v1.0.0-beta.1) · [All releases](https://github.com/Pix3lM0on/skybound/releases) · [Development builds](https://github.com/Pix3lM0on/skybound/actions/workflows/build.yml)
+[Download 1.0.0](https://github.com/Pix3lM0on/skybound/releases/tag/v1.0.0) · [All releases](https://github.com/Pix3lM0on/skybound/releases) · [Development builds](https://github.com/Pix3lM0on/skybound/actions/workflows/build.yml)
 
-Choose a `.mrpack` from the release assets. Back up existing worlds before trying a beta.
+Choose a `.mrpack` from the release assets. Back up existing worlds before updating.
 
 | Edition | How to use it |
 | --- | --- |
 | **Client** | Import into a new desktop launcher instance. |
-| **Android** | Use an Android launcher that supports NeoForge and `.mrpack` imports. We recommend Amethyst. |
+| **Android** | Use an Android launcher that supports NeoForge and `.mrpack` imports. We recommend Amethyst. This build targets ARM64 and still needs on-device testing. |
 | **Server** | Use a server-side Modrinth pack installer to host your own world. |
 
 For singleplayer, choose **Sky Islands** and the **Skybound** preset. The server pack has the **whitelist enabled by default** and includes **Creeper Warning**, a datapack that makes nearby creepers glow green.
 
-A public server is planned for later.
-
 <details>
-<summary><strong>Included mods (73)</strong> · Click to expand</summary>
+<summary><strong>Included mods (87)</strong> · Click to expand</summary>
 
-### All three editions (38)
+### All three editions (48)
 
-| A–C | E–M | N–Y |
-| --- | --- | --- |
-| [AppleSkin](https://modrinth.com/mod/EsAfCjCV) | [Effortless Building](https://modrinth.com/mod/DYtfQEYj) | [Nature's Compass](https://modrinth.com/mod/fPetb5Kh) |
-| [Balm](https://modrinth.com/mod/MBAkmtvl) | [Explorer's Compass](https://modrinth.com/mod/RV1qfVQ8) | [Placebo](https://modrinth.com/mod/tCkE8p2N) |
-| [CC: Tweaked](https://modrinth.com/mod/gu7yAYhd) | [Fast Suite](https://modrinth.com/mod/roccmqou) | [Polymorph](https://modrinth.com/mod/tagwiZkJ) |
-| [Cloth Config v15 API](https://modrinth.com/mod/9s6osm5g) | [Ferrite Core](https://modrinth.com/mod/uXXizFIs) | [Puzzles Lib](https://modrinth.com/mod/QAGBst4M) |
-| [Clumps](https://modrinth.com/mod/Wnxd13zP) | [Hang Glider](https://modrinth.com/mod/uHWrqYcS) | [Sable](https://modrinth.com/mod/T9PomCSv) |
-| [Corpse](https://modrinth.com/mod/WrpuIfhw) | [Inventorio](https://modrinth.com/mod/LcafSQPm) | [Simple Radio](https://modrinth.com/mod/S7b8mMXS) |
-| [Crafting Tweaks](https://modrinth.com/mod/DMu0oBKf) | [Jade](https://modrinth.com/mod/nvQzSEkH) | [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) |
-| [Create](https://modrinth.com/mod/LNytGWDc) | [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) | [Sky Archipelago](https://modrinth.com/mod/sHFNUlBU) |
-| [Create Aeronautics](https://modrinth.com/mod/oWaK0Q19) | [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) | [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) |
-| [Create: Avionics](https://modrinth.com/mod/h4nsLvjf) | [Lexiconfig](https://modrinth.com/mod/D157Rgyf) | [Sophisticated Core](https://modrinth.com/mod/nmoqTijg) |
-| [Create: Connected](https://modrinth.com/mod/Vg5TIO6d) | [Lithium](https://modrinth.com/mod/gvQqBUqZ) | [spark](https://modrinth.com/mod/l6YH9Als) |
-| [Create: Copycats+](https://modrinth.com/mod/UT2M39wf) | [Mezz Config](https://modrinth.com/mod/7tEfOcA7) | [YARRP](https://modrinth.com/mod/Z2RtCqwR) |
-| [Create: Geothermal](https://www.curseforge.com/minecraft/mc-mods/create-geothermal) | [ModernFix](https://modrinth.com/mod/nmDcB62a) |  |
+[Aeronautics Claims](https://modrinth.com/mod/CwZ8q37q) · [AppleSkin](https://modrinth.com/mod/EsAfCjCV) · [Balm](https://modrinth.com/mod/MBAkmtvl) · [CC: Tweaked](https://modrinth.com/mod/gu7yAYhd) · [Cloth Config v15 API](https://modrinth.com/mod/9s6osm5g) · [Clumps](https://modrinth.com/mod/Wnxd13zP) · [Corpse](https://modrinth.com/mod/WrpuIfhw) · [Crafting Tweaks](https://modrinth.com/mod/DMu0oBKf) · [Create Aeronautics](https://modrinth.com/mod/oWaK0Q19) · [Create Central Kitchen](https://modrinth.com/mod/btq68HMO) · [Create Dragons Plus](https://modrinth.com/mod/dzb1a5WV) · [Create: Avionics](https://modrinth.com/mod/h4nsLvjf) · [Create: Connected](https://modrinth.com/mod/Vg5TIO6d) · [Create: Copycats+](https://modrinth.com/mod/UT2M39wf) · [Create: Geothermal](https://www.curseforge.com/minecraft/mc-mods/create-geothermal) · [Create](https://modrinth.com/mod/LNytGWDc) · [Curios](https://modrinth.com/mod/vvuO3ImH) · [Effortless Structure](https://modrinth.com/mod/EF68hjiy) · [Explorer's Compass](https://modrinth.com/mod/RV1qfVQ8) · [Farmer’s Delight](https://modrinth.com/mod/R2OftAxM) · [Fast Suite](https://modrinth.com/mod/roccmqou) · [Ferrite Core](https://modrinth.com/mod/uXXizFIs) · [Hang Glider](https://modrinth.com/mod/uHWrqYcS) · [Inventorio](https://modrinth.com/mod/LcafSQPm) · [Jade](https://modrinth.com/mod/nvQzSEkH) · [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) · [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) · [Lexiconfig](https://modrinth.com/mod/D157Rgyf) · [Lithium](https://modrinth.com/mod/gvQqBUqZ) · [Mezz Config](https://modrinth.com/mod/7tEfOcA7) · [ModernFix](https://modrinth.com/mod/nmDcB62a) · [Nature's Compass](https://modrinth.com/mod/fPetb5Kh) · [Open Parties and Claims](https://modrinth.com/mod/gF3BGWvG) · [Pizza Delight](https://modrinth.com/mod/6VTyLLiG) · [Placebo](https://modrinth.com/mod/tCkE8p2N) · [Platform](https://modrinth.com/mod/i6fiqm5y) · [Polymorph](https://modrinth.com/mod/tagwiZkJ) · [Puzzles Lib](https://modrinth.com/mod/QAGBst4M) · [Sable](https://modrinth.com/mod/T9PomCSv) · [Simple Radio](https://modrinth.com/mod/S7b8mMXS) · [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) · [Sky Archipelago](https://modrinth.com/mod/sHFNUlBU) · [Slice & Dice](https://modrinth.com/mod/GmjmRQ0A) · [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) · [Sophisticated Core](https://modrinth.com/mod/nmoqTijg) · [spark](https://modrinth.com/mod/l6YH9Als) · [Vanilla Backport](https://modrinth.com/mod/6xwxDTgf) · [YARRP](https://modrinth.com/mod/Z2RtCqwR)
 
-### Client and Android (22)
+### Desktop and Android (23)
 
-| A–E | E–P | P–Z |
-| --- | --- | --- |
-| [Aeronautics Flight HUD](https://modrinth.com/mod/w9pGinyI) | [Entity Model Features](https://modrinth.com/mod/4I1XuqiY) | [Procedural Bites](https://modrinth.com/mod/WkY5Pi7j) |
-| [Better Advancements](https://modrinth.com/mod/Q2OqKxDG) | [Entity Texture Features](https://modrinth.com/mod/BVzZfTc1) | [RenderScale](https://modrinth.com/mod/Va8PJBFX) |
-| [Better Mount HUD](https://modrinth.com/mod/eJavP8Jd) | [FPS Monitor](https://modrinth.com/mod/3AHrP4M0) | [Searchables](https://modrinth.com/mod/fuuu3xnx) |
-| [BetterF3](https://modrinth.com/mod/8shC1gFX) | [ImmediatelyFast](https://modrinth.com/mod/5ZwdcRci) | [ShulkerBoxTooltip](https://modrinth.com/mod/2M01OLQq) |
-| [Bookshelf](https://modrinth.com/mod/uy4Cnpcm) | [Inventory Profiles Next](https://modrinth.com/mod/O7RBXm3n) | [Xaero's Minimap](https://modrinth.com/mod/1bokaNcj) |
-| [Controlling](https://modrinth.com/mod/xv94TkTM) | [libIPN](https://modrinth.com/mod/onSQdWhM) | [Zume](https://modrinth.com/mod/o6qsdrrQ) |
-| [Dynamic FPS](https://modrinth.com/mod/LQ3K71Q1) | [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) |  |
-| [Enchantment Descriptions](https://modrinth.com/mod/UVtY3ZAC) | [PrickleMC](https://modrinth.com/mod/aaRl8GiW) |  |
+[Aeronautics Flight HUD](https://modrinth.com/mod/w9pGinyI) · [Better Advancements](https://modrinth.com/mod/Q2OqKxDG) · [Better Mount HUD](https://modrinth.com/mod/eJavP8Jd) · [BetterF3](https://modrinth.com/mod/8shC1gFX) · [Bookshelf](https://modrinth.com/mod/uy4Cnpcm) · [Controlling](https://modrinth.com/mod/xv94TkTM) · [Dynamic FPS](https://modrinth.com/mod/LQ3K71Q1) · [Enchantment Descriptions](https://modrinth.com/mod/UVtY3ZAC) · [Entity Model Features](https://modrinth.com/mod/4I1XuqiY) · [Entity Texture Features](https://modrinth.com/mod/BVzZfTc1) · [FPS Monitor](https://modrinth.com/mod/3AHrP4M0) · [ImmediatelyFast](https://modrinth.com/mod/5ZwdcRci) · [Inventory Profiles Next](https://modrinth.com/mod/O7RBXm3n) · [libIPN](https://modrinth.com/mod/onSQdWhM) · [Mouse Tweaks](https://modrinth.com/mod/aC3cM3Vq) · [PrickleMC](https://modrinth.com/mod/aaRl8GiW) · [Procedural Bites](https://modrinth.com/mod/WkY5Pi7j) · [RenderScale](https://modrinth.com/mod/Va8PJBFX) · [Searchables](https://modrinth.com/mod/fuuu3xnx) · [ShulkerBoxTooltip](https://modrinth.com/mod/2M01OLQq) · [Xaero's Minimap](https://modrinth.com/mod/1bokaNcj) · [Xaero’s World Map](https://modrinth.com/mod/NcUtCpym) · [Zume](https://modrinth.com/mod/o6qsdrrQ)
 
-### Client only (11)
+### Desktop and server (1)
 
-| A–C | C–S | S–T |
-| --- | --- | --- |
-| [AmbientSounds](https://modrinth.com/mod/fM515JnW) | [CreativeCore](https://modrinth.com/mod/OsZiaDHq) | [Sodium](https://modrinth.com/mod/AANobbMI) |
-| [BadOptimizations](https://modrinth.com/mod/g96Z4WVZ) | [EntityCulling](https://modrinth.com/mod/NNAgCjsB) | [Sound Physics Remastered](https://modrinth.com/mod/qyVF9oeo) |
-| [Better Beds](https://modrinth.com/mod/kKwy3HU9) | [LambDynamicLights](https://modrinth.com/mod/yBW8D80W) | [Talking Heads](https://modrinth.com/mod/Os35nfkh) |
-| [Create: Sky](https://www.curseforge.com/minecraft/mc-mods/create-sky) | [Sodium Extra](https://modrinth.com/mod/PtjYWJkn) |  |
+[Create: Sky](https://www.curseforge.com/minecraft/mc-mods/create-sky)
+
+### Desktop only (11)
+
+[AmbientSounds](https://modrinth.com/mod/fM515JnW) · [BadOptimizations](https://modrinth.com/mod/g96Z4WVZ) · [Better Beds](https://modrinth.com/mod/kKwy3HU9) · [CreativeCore](https://modrinth.com/mod/OsZiaDHq) · [EntityCulling](https://modrinth.com/mod/NNAgCjsB) · [LambDynamicLights](https://modrinth.com/mod/yBW8D80W) · [Mod Menu (NeoForge Edition)](https://modrinth.com/mod/31TqAmXC) · [Sodium Extra](https://modrinth.com/mod/PtjYWJkn) · [Sodium](https://modrinth.com/mod/AANobbMI) · [Sound Physics Remastered](https://modrinth.com/mod/qyVF9oeo) · [Talking Heads](https://modrinth.com/mod/Os35nfkh)
 
 ### Android only (1)
 
 [Sable Android Patch](https://modrinth.com/mod/Fo4aonKl)
 
-### Server only (1)
+### Server only (3)
 
-[MixAuth](https://modrinth.com/mod/GzSiVPHb)
+[Mc2Discord](https://modrinth.com/mod/Cfbcv7uF) · [MixAuth](https://modrinth.com/mod/GzSiVPHb) · [Skin Restorer](https://modrinth.com/mod/ghrZDhGW)
 
 </details>
 

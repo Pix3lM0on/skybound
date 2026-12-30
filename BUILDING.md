@@ -14,6 +14,7 @@ This creates three standalone Packwiz projects in `build/` and three Modrinth ar
 - [skybound.toml](skybound.toml) sets the version, loader and layers for each profile.
 - [shared](packs/shared) contains the same gameplay downloads for all three packs.
 - [visuals](packs/visuals) provides both player packs with tools, resource packs and the island preset.
+- [weather](packs/weather) adds Create: Sky to desktop and server.
 - [client](packs/client), [android](packs/android) and [server](packs/server) hold platform-specific settings and downloads.
 - [assets](assets) contains the title artwork, splashes and Creeper Warning source.
 
@@ -23,5 +24,5 @@ Pushes to main and pull requests build and validate the archives. A pushed tag m
 
 Third-party mods and resource packs belong to their respective authors. Most downloads come from Modrinth. If your launcher blocks CurseForge downloads, install the matching files manually in the instance's `mods` folder.
 
-- [Create: Sky 0.1.2](https://www.curseforge.com/minecraft/mc-mods/create-sky/files/9772735) for desktop only
+- [Create: Sky 0.1.2](https://www.curseforge.com/minecraft/mc-mods/create-sky/files/9772735) for desktop and server
 - [Create: Geothermal 0.1.0](https://www.curseforge.com/minecraft/mc-mods/create-geothermal/files/10609975) for all three editions. The mod appears as Create: Hot Rock in game.

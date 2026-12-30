@@ -2,8 +2,8 @@
 
 [clouds]
 enabled = true
-cloudHeight = 192
-cloudThickness = 128
+cloudHeight = 160
+cloudThickness = 32
 blockSize = 4
 coverage = 0.5
 rainCoverage = 0.88
@@ -26,5 +26,5 @@ haze = 1.0
 
 [quality]
 farClouds = false
-cloudSteps = 128
+cloudSteps = 64
 shaftSteps = 32

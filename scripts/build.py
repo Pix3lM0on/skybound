@@ -156,5 +156,5 @@ if __name__ == "__main__":
     for old in DIST.glob("Skybound-*.mrpack"):
         old.unlink()
     locks = {k: build(k, v, args.cache) for k, v in CONFIG["profiles"].items()}
-    common = {p: h for p, h in locks["server"].items() if not p.startswith("mods/mixauth-")}
-    require(common == locks["client"] == locks["android"], "Gameplay versions differ")
+    common = {p: h for p, h in locks["server"].items() if not p.startswith(("mods/mixauth-", "mods/mc2discord-", "mods/skinrestorer-"))}
+    require(common == locks["client"] and {p:h for p,h in common.items() if not p.startswith("mods/createsky-")} == locks["android"], "Gameplay versions differ")

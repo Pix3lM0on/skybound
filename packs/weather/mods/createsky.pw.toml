@@ -1,6 +1,6 @@
 name = "createsky"
 filename = "createsky-0.1.2.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://mediafilez.forgecdn.net/files/9772/735/createsky-0.1.2.jar"

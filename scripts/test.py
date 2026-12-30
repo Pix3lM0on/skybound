@@ -60,6 +60,13 @@ for profile in CONFIG["profiles"]:
             require(any("sable-android-patch" in p for p in downloads), "Android Sable patch")
         if profile == "client":
             require("mods/sodium-neoforge-0.8.12+mc1.21.1.jar" in downloads, "Sodium pin")
+        require(("mods/createsky-0.1.2.jar" in downloads) == (profile != "android"), "Sky profile")
+        if profile == "server":
+            storms = tomllib.loads(z.read("overrides/config/createsky-server.toml").decode())["storms"]
+            require(storms["enabled"] and storms["cloudTop"] == 192, "Storm settings")
+        if profile == "client":
+            clouds = tomllib.loads(z.read("overrides/config/createsky-client.toml").decode())["clouds"]
+            require(clouds["cloudHeight"] + clouds["cloudThickness"] == 192, "Cloud ceiling")
         print(profile, "passed")
 
 require(resource_packs["client"] == resource_packs["android"], "Resource packs differ")
