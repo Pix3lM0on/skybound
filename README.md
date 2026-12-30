@@ -25,9 +25,9 @@ For singleplayer, choose **Sky Islands** and the **Skybound** preset. The server
 A public server is planned for later.
 
 <details>
-<summary><strong>Included mods (75)</strong> · Click to expand</summary>
+<summary><strong>Included mods (73)</strong> · Click to expand</summary>
 
-### All three editions (40)
+### All three editions (38)
 
 | A–C | E–M | N–Y |
 | --- | --- | --- |
@@ -36,15 +36,14 @@ A public server is planned for later.
 | [CC: Tweaked](https://modrinth.com/mod/gu7yAYhd) | [Fast Suite](https://modrinth.com/mod/roccmqou) | [Polymorph](https://modrinth.com/mod/tagwiZkJ) |
 | [Cloth Config v15 API](https://modrinth.com/mod/9s6osm5g) | [Ferrite Core](https://modrinth.com/mod/uXXizFIs) | [Puzzles Lib](https://modrinth.com/mod/QAGBst4M) |
 | [Clumps](https://modrinth.com/mod/Wnxd13zP) | [Hang Glider](https://modrinth.com/mod/uHWrqYcS) | [Sable](https://modrinth.com/mod/T9PomCSv) |
-| [Collective](https://modrinth.com/mod/e0M1UDsY) | [Inventorio](https://modrinth.com/mod/LcafSQPm) | [Simple Radio](https://modrinth.com/mod/S7b8mMXS) |
-| [Corpse](https://modrinth.com/mod/WrpuIfhw) | [Jade](https://modrinth.com/mod/nvQzSEkH) | [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) |
-| [Crafting Tweaks](https://modrinth.com/mod/DMu0oBKf) | [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) | [Sky Archipelago](https://modrinth.com/mod/sHFNUlBU) |
-| [Create](https://modrinth.com/mod/LNytGWDc) | [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) | [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) |
-| [Create Aeronautics](https://modrinth.com/mod/oWaK0Q19) | [Lexiconfig](https://modrinth.com/mod/D157Rgyf) | [Sophisticated Core](https://modrinth.com/mod/nmoqTijg) |
-| [Create: Avionics](https://modrinth.com/mod/h4nsLvjf) | [Lithium](https://modrinth.com/mod/gvQqBUqZ) | [spark](https://modrinth.com/mod/l6YH9Als) |
-| [Create: Connected](https://modrinth.com/mod/Vg5TIO6d) | [Mezz Config](https://modrinth.com/mod/7tEfOcA7) | [Tree Harvester](https://modrinth.com/mod/abooMhox) |
-| [Create: Copycats+](https://modrinth.com/mod/UT2M39wf) | [ModernFix](https://modrinth.com/mod/nmDcB62a) | [YARRP](https://modrinth.com/mod/Z2RtCqwR) |
-| [Create: Geothermal](https://www.curseforge.com/minecraft/mc-mods/create-geothermal) | | |
+| [Corpse](https://modrinth.com/mod/WrpuIfhw) | [Inventorio](https://modrinth.com/mod/LcafSQPm) | [Simple Radio](https://modrinth.com/mod/S7b8mMXS) |
+| [Crafting Tweaks](https://modrinth.com/mod/DMu0oBKf) | [Jade](https://modrinth.com/mod/nvQzSEkH) | [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) |
+| [Create](https://modrinth.com/mod/LNytGWDc) | [Just Enough Items](https://modrinth.com/mod/u6dRKJwZ) | [Sky Archipelago](https://modrinth.com/mod/sHFNUlBU) |
+| [Create Aeronautics](https://modrinth.com/mod/oWaK0Q19) | [Kotlin for Forge](https://modrinth.com/mod/ordsPcFz) | [Sophisticated Backpacks](https://modrinth.com/mod/TyCTlI4b) |
+| [Create: Avionics](https://modrinth.com/mod/h4nsLvjf) | [Lexiconfig](https://modrinth.com/mod/D157Rgyf) | [Sophisticated Core](https://modrinth.com/mod/nmoqTijg) |
+| [Create: Connected](https://modrinth.com/mod/Vg5TIO6d) | [Lithium](https://modrinth.com/mod/gvQqBUqZ) | [spark](https://modrinth.com/mod/l6YH9Als) |
+| [Create: Copycats+](https://modrinth.com/mod/UT2M39wf) | [Mezz Config](https://modrinth.com/mod/7tEfOcA7) | [YARRP](https://modrinth.com/mod/Z2RtCqwR) |
+| [Create: Geothermal](https://www.curseforge.com/minecraft/mc-mods/create-geothermal) | [ModernFix](https://modrinth.com/mod/nmDcB62a) |  |
 
 ### Client and Android (22)
 
