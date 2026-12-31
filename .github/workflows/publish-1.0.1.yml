@@ -1,0 +1,45 @@
+name: Publish Skybound 1.0.1
+on:
+  push:
+    branches: [publish/skybound-1.0.1]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 876377e9210e8d092b2fa4a9eafb6c43280c1928
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python scripts/build.py
+          cp releases/v1.0.1.md dist/
+          cd dist
+          cat > SHA256SUMS <<'EOF'
+          47f8b9172d1ada32e72645097dcd5106b55ee0f6490f2472e2ed4d799a884102  Skybound-Android-1.0.1.mrpack
+          2fd804834b8fdc98e0fc4fb7b9cec5a3b21a4601b07f3b0dcd98d593318fa334  Skybound-Client-1.0.1.mrpack
+          8fcc35d4a4356940dae5b3d1525b8e5c534f1da6c7799692c0ac3dc29848c33e  Skybound-Server-1.0.1.mrpack
+          EOF
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Skybound
+          path: dist/
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: Skybound
+          path: dist
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.1 dist/*.mrpack dist/SHA256SUMS --repo "$GITHUB_REPOSITORY" --target 876377e9210e8d092b2fa4a9eafb6c43280c1928 --title "Skybound 1.0.1 · Pocket computer hotfix" --notes-file dist/v1.0.1.md --latest
