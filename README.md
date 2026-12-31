@@ -10,7 +10,7 @@ Your first crossing might be a one-block-wide dirt bridge. Your next one could b
 
 ## Play Skybound
 
-[Download 1.0.0](https://github.com/Pix3lM0on/skybound/releases/tag/v1.0.0) · [All releases](https://github.com/Pix3lM0on/skybound/releases) · [Development builds](https://github.com/Pix3lM0on/skybound/actions/workflows/build.yml)
+[Download latest](https://github.com/Pix3lM0on/skybound/releases/latest) · [All releases](https://github.com/Pix3lM0on/skybound/releases) · [Development builds](https://github.com/Pix3lM0on/skybound/actions/workflows/build.yml)
 
 Choose a `.mrpack` from the release assets. Back up existing worlds before updating.
 
